@@ -1,0 +1,20 @@
+[project]
+name =  "exe6_outliers"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Diego Gil",email = "diegogil.ads@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "numpy (>=2.4.2,<3.0.0)",
+    "scikit-learn (>=1.8.0,<2.0.0)"
+]
+
+[tool.poetry]
+packages = [{include = "exe6_outliers", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
