@@ -1,0 +1,24 @@
+[project]
+name = "exe2-1"
+version = "0.1.0"
+description = "Desafio de Grafos e Estatística - Aula 05"
+authors = [
+    {name = "Diego Gil", email = "diegogil.ads@gmail.com"}
+]
+# Ajustado para evitar a versão problemática 3.14.1 conforme o erro anterior
+requires-python = ">=3.14,<3.14.1 || >3.14.1"
+dependencies = [
+    "pandas>=3.0.1",
+    "numpy>=2.4.2",
+    "matplotlib>=3.10.8",
+    "seaborn>=0.13.2",
+    "networkx>=3.2"
+]
+
+[tool.poetry]
+# Este campo é necessário para o Poetry identificar onde está seu código fonte
+packages = [{include = "exe2"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
